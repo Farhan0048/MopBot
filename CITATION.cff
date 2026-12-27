@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "The project license requires a citation in publications that reuse the covered material or report results generated with it."
+authors:
+  - family-names: Hamid
+    given-names: Farhan
+title: "Mop Bot"
+url: "https://github.com/Farhan0048/MopBot"
+preferred-citation:
+  type: software
+  authors:
+    - family-names: Hamid
+      given-names: Farhan
+  title: "Mop Bot"
+  year: 2024
+  url: "https://github.com/Farhan0048/MopBot"
